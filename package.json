@@ -3,26 +3,30 @@
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "dev": "node --watch app.js",
+    "test": "node --test test/*.test.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@gitlab.com/for-a-while/sprintpoker-backend.git"
+    "url": "git+https://github.com/namosarawut/sprint-poker-manager.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://gitlab.com/for-a-while/sprintpoker-backend/issues"
+    "url": "https://github.com/namosarawut/sprint-poker-manager/issues"
   },
-  "homepage": "https://gitlab.com/for-a-while/sprintpoker-backend#readme",
-  "description": "",
+  "homepage": "https://github.com/namosarawut/sprint-poker-manager#readme",
+  "description": "Socket.IO server for Sprint Poker",
   "dependencies": {
     "express": "^4.19.2",
     "socket.io": "^4.7.5"
   },
   "devDependencies": {
-    "nodemon": "^3.1.4"
+    "socket.io-client": "^4.7.5"
+  },
+  "private": true,
+  "engines": {
+    "node": "22.x"
   }
 }
